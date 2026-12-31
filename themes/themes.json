@@ -1,0 +1,107 @@
+[
+  {
+    "name": "NearsX Doff Black",
+    "author": "NearsXMusic",
+    "accent": "#F2F2F5",
+    "background": "#0A0A0C",
+    "card": "#17171B"
+  },
+  {
+    "name": "NearsX Glass Emerald",
+    "author": "NearsXMusic",
+    "accent": "#1ED760",
+    "background": "#080A09",
+    "card": "#141816"
+  },
+  {
+    "name": "NearsX Midnight Glass",
+    "author": "NearsXMusic",
+    "accent": "#8FB4FF",
+    "background": "#0A0C14",
+    "card": "#161A26"
+  },
+  {
+    "name": "NearsX Violet Glass",
+    "author": "NearsXMusic",
+    "accent": "#C99BFF",
+    "background": "#0E0A14",
+    "card": "#1D1628"
+  },
+  {
+    "name": "NearsX Rose Glass",
+    "author": "NearsXMusic",
+    "accent": "#FF8FAB",
+    "background": "#120A0D",
+    "card": "#24141B"
+  },
+  {
+    "name": "NearsX Amber Glass",
+    "author": "NearsXMusic",
+    "accent": "#FFC24B",
+    "background": "#100D08",
+    "card": "#211A10"
+  },
+  {
+    "name": "Dracula",
+    "author": "Zeno Rocha",
+    "accent": "#BD93F9",
+    "background": "#282A36",
+    "card": "#343746"
+  },
+  {
+    "name": "Nord",
+    "author": "Sven Greb",
+    "accent": "#88C0D0",
+    "background": "#2E3440",
+    "card": "#3B4252"
+  },
+  {
+    "name": "Gruvbox",
+    "author": "Pavel Pertsev",
+    "accent": "#FABD2F",
+    "background": "#282828",
+    "card": "#3C3836"
+  },
+  {
+    "name": "Catppuccin Mocha",
+    "author": "Catppuccin",
+    "accent": "#CBA6F7",
+    "background": "#1E1E2E",
+    "card": "#313244"
+  },
+  {
+    "name": "Tokyo Night",
+    "author": "enkia",
+    "accent": "#7AA2F7",
+    "background": "#1A1B26",
+    "card": "#292E42"
+  },
+  {
+    "name": "Rosé Pine",
+    "author": "Rosé Pine",
+    "accent": "#EBBCBA",
+    "background": "#191724",
+    "card": "#26233A"
+  },
+  {
+    "name": "Solarized Dark",
+    "author": "Ethan Schoonover",
+    "accent": "#2AA198",
+    "background": "#002B36",
+    "card": "#073642"
+  },
+  {
+    "name": "Everforest",
+    "author": "sainnhe",
+    "accent": "#A7C080",
+    "background": "#2D353B",
+    "card": "#343F44"
+  },
+  {
+    "name": "Kanagawa",
+    "author": "rebelot",
+    "accent": "#7E9CD8",
+    "background": "#1F1F28",
+    "card": "#2A2A37"
+  }
+]
