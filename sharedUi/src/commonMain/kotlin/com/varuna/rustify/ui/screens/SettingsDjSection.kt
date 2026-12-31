@@ -292,7 +292,7 @@ fun DjSettingsSection() {
                             expanded = voiceLangExpanded,
                             onDismissRequest = { voiceLangExpanded = false },
                         containerColor = Color(0xF2141418), shape = RoundedCornerShape(22.dp)
-) {
+) {
                             voiceLangOptions.forEach { (code, name) ->
                                 DropdownMenuItem(
                                     text = { Text(name) },

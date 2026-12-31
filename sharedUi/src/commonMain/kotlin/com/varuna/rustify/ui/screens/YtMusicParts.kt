@@ -218,7 +218,7 @@ fun YtmTrackListItem(
             expanded = showMenu,
             onDismissRequest = { showMenu = false },
         containerColor = Color(0xF2141418), shape = RoundedCornerShape(22.dp)
-) {
+) {
             if (onAddToQueue != null) {
                 DropdownMenuItem(
                     text = { Text(stringResource(Res.string.track_menu_add_queue)) },

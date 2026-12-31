@@ -512,7 +512,7 @@ private fun RustifyLinkSection() {
                 expanded = wrapperMenuExpanded,
                 onDismissRequest = { wrapperMenuExpanded = false },
             containerColor = Color(0xF2141418), shape = RoundedCornerShape(22.dp)
-) {
+) {
                 AppLinksHosts.verifiedHosts.forEach { host ->
                     DropdownMenuItem(
                         text = { Text(host) },
