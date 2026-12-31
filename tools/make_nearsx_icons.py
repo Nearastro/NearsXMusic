@@ -3,6 +3,8 @@ from PIL import Image,ImageDraw
 root=pathlib.Path(__file__).resolve().parent.parent
 icon=Image.open(__import__('io').BytesIO(base64.b64decode((root/'assets/nearsx-icon.png.b64').read_text()))).convert('RGB')
 res=root/'app/src/main/res'
+for d in ('ldpi','mdpi','hdpi','xhdpi','xxhdpi','xxxhdpi'):
+    (res/f'mipmap-{d}').mkdir(parents=True,exist_ok=True)
 sizes={'ldpi':36,'mdpi':48,'hdpi':72,'xhdpi':96,'xxhdpi':144,'xxxhdpi':192}
 fg={'mdpi':108,'hdpi':162,'xhdpi':216,'xxhdpi':324,'xxxhdpi':432}
 for d,s in sizes.items():
