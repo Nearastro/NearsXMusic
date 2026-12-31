@@ -9,3 +9,12 @@ plugins {
     // Compose Multiplatform for :sharedUi (the APK's interface too, docs serie-4.x/26) and :desktopApp.
     alias(libs.plugins.compose.multiplatform) apply false
 }
+// NearsXMusic CI diagnostic: surface the real build error as a GitHub annotation
+gradle.buildFinished {
+    val f = failure
+    if (f != null) {
+        var msg = generateSequence(f) { it.cause }.joinToString(" <- ") { it.message ?: it.toString() }
+        msg = msg.replace("%", "%25").replace("\n", "%0A").replace("\r", "%0D")
+        println("::error title=NearsXBuild::" + msg.take(3000))
+    }
+}
