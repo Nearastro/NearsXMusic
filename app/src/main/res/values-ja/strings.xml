@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NearsXMusic</string>
+
+    <!-- Settings -->
+    <string name="settings_extraction_engine">抽出エンジン</string>
+    <string name="settings_ytdlp_desc">ブロックなしで直接リンクを取得するための内部エンジン。曲のエラーが発生した場合は更新してください。</string>
+    <string name="settings_canvas_fit_title">Canvasを幅に合わせる</string>
+    <string name="settings_canvas_fit_desc">Canvas動画の縦横比を保ちます（幅に合わせる）。オフにすると全画面に引き伸ばします。</string>
+    <string name="settings_ytdlp_current_version">現在のバージョン: %1$s</string>
+    <string name="settings_ytdlp_updated">yt-dlp を更新しました</string>
+    <string name="settings_nightly_version">Nightly バージョン</string>
+    <string name="settings_nightly_desc">最新のブロック解除修正を含むデイリービルド。不安定な場合があります。</string>
+
+    <string name="settings_storage">ストレージ</string>
+    <string name="storage_apart">パートに分けた曲（カラオケ・練習）</string>
+    <string name="storage_streamed">音声キャッシュ</string>
+    <string name="storage_of_cache">このうち %1$s がキャッシュです。システムが自動で消すことがありますが、保存したものは残ります。</string>
+    <string name="storage_images">ジャケットと画像</string>
+    <string name="storage_languages">歌詞翻訳用の言語</string>
+    <string name="storage_lists">すぐ開くためのリスト</string>
+    <string name="storage_other">その他</string>
+    <string name="settings_download_mp3">MP3に変換</string>
+    <string name="settings_download_mp3_desc">オフ: 配信されたままの音声（OpusまたはM4A）で保存。小さく、音質の劣化もありません。オン: 他の形式を読めないプレーヤー向けに320 kbpsのMP3で保存します。</string>
+    <string name="playback_waiting_network">接続なし — ネットワークが戻るとここから再開します</string>
+    <string name="playback_no_source">再生できるソースが見つかりませんでした</string>
+    <string name="playback_failing_in_a_row">続けて何曲も再生できなかったため、キューを飛ばし続けずにここで停止しました。再生を押すと再試行します。</string>
+
+    <!-- LibraryScreen extras -->
+
+    <string name="track_menu_url_not_found">オーディオが見つかりませんでした</string>
+    <string name="track_menu_download_error">ダウンロード エラー</string>
+    <string name="track_menu_downloaded_toast">ダウンロード完了: %1$s</string>
+
+    <!-- Library -->
+
+    <!-- General -->
+    <string name="general_retry">再試行</string>
+
+    <!-- E90 — DJ IA -->
+    <string name="settings_dj_local_note">端末上のAIの有無を確認しています…</string>
+    <!-- Lyrics providers (chain) + Debug (Android Auto preview) -->
+    <string name="lyrics_provider_lrclib">LRCLIB</string>
+    <string name="lyrics_provider_file">ファイル内の歌詞</string>
+    <string name="lyrics_provider_musixmatch">Musixmatch</string>
+    <string name="lyrics_provider_genius">Genius</string>
+    <string name="lyrics_provider_petitlyrics">PetitLyrics</string>
+    <string name="settings_debug">デバッグ</string>
+    <string name="settings_auto_preview">Android Auto プレビュー</string>
+    <string name="settings_auto_preview_hint">Android Auto に表示される閲覧ツリーの概略です。</string>
+    <string name="settings_auto_preview_empty">まだ何もありません。</string>
+    <string name="settings_back">戻る</string>
+    <!-- E99 — travel playlist -->
+    <string name="travel_title">トラベルプレイリスト</string>
+    <string name="travel_maptiler_key">MapTiler API キー（任意）</string>
+    <string name="travel_maptiler_key_desc">空欄なら内蔵のキーレス OSM ベースマップを使います。より高精細なベクトルタイルを使うには maptiler.com で無料アカウントを作成してキーを貼り付けてください。</string>
+    <string name="travel_google_key">Google Geocoding API キー (任意)</string>
+    <string name="travel_google_key_desc">Google Cloud プロジェクトを作成して Geocoding API を有効にしてください。設定するとキー不要の検索の代わりに使われ、郊外の住所がより正確に見つかります。Google には毎月の無料枠があります。</string>
+    <string name="travel_google_key_on">Google Geocoding で検索します（どんな住所にも高精度）。</string>
+    <string name="travel_google_key_off">Photon + Nominatim（OpenStreetMap、キー不要）で検索します。</string>
+    <string name="travel_maptiler_key_off">キー不要のベースマップ（OpenFreeMap / OpenStreetMap）を使用中。</string>
+    <string name="travel_maptiler_key_on">あなたのキーで MapTiler Cloud のベクタータイルを使用中。</string>
+
+    <!-- E109 — アプリ内アップデーター -->
+    <string name="web_player_title">ウェブプレーヤー</string>
+    <string name="web_player_reload">再読み込み</string>
+    <string name="web_player_layout_width">レイアウト幅</string>
+    <string name="web_player_layout_mobile">モバイル</string>
+    <string name="web_player_two_finger_hint">曲を2本指でタップすると再生します。Spotifyのプレーヤーはダブルクリックを必要とし、タッチ操作では送れないためです。</string>
+    <!-- E124 — 仮想マウス -->
+    <string name="web_player_pointer">ポインタ</string>
+    <string name="web_player_pointer_hint">ドラッグでポインタを移動 · タップでクリック · 2本指タップで再生 · 2本指でスクロール。</string>
+    <string name="web_player_adblock">トラッカーをブロック</string>
+    <string name="web_player_adblock_desc">uBlock Origin のフィルターリストで、ウェブプレーヤー内のサードパーティ広告とトラッカーを遮断します。Spotify 自身のサーバーは決して遮断しません。ページの動作がおかしいときはオフにしてください。</string>
+    <!-- E120 — Doze の除外 -->
+    <string name="settings_battery_title">バックグラウンド再生</string>
+    <string name="settings_battery_exempt">電池の最適化はRustifyで無効です</string>
+    <string name="settings_battery_restricted">電池の最適化がRustifyを制限しています</string>
+    <string name="settings_battery_desc">画面を消したまま時間が経つと、Androidはネットワークを停止しウェイクロックを無視するため、次の曲を読み込めず再生が止まります。復帰には画面を点ける必要があります。回避するにはバックグラウンド動作を許可するしかありません。アプリを再インストールすると設定は戻ります。</string>
+    <string name="settings_battery_allow">バックグラウンド動作を許可</string>
+    <string name="settings_battery_vendor_hint">メーカー独自の電池管理がAndroidのものとは別に動作しており、ここではAndroid側しか確認できません。正しく設定していても赤のままになることがあります。アプリの電池設定を「制限なし」にし、自動起動も有効にしたうえで、再生が止まるかどうかを確認してください。</string>
+    <!-- E117 — 再生エンジンとしてのウェブプレーヤー（フォールバックと自己診断つき） -->
+    <string name="settings_playback_engine">再生エンジン</string>
+    <string name="web_player_backend">Spotifyのウェブプレーヤーを優先（実験的）</string>
+    <string name="web_player_backend_desc">Rustifyの操作でSpotify本体のウェブプレーヤーを制御して再生します。ローカルファイルやYouTube Music、ページが再生できない曲は上のバックエンドに引き継がれます。</string>
+    <string name="wp_test_run">ウェブプレーヤーをテスト</string>
+    <string name="wp_test_hint">必要な条件を順に確認し、実際に再生を開始します。再生中の曲、なければお気に入りを使います。</string>
+    <string name="notif_save">ライブラリに保存</string>
+    <string name="notif_saved">ライブラリから削除</string>
+    <string name="wp_test_step_webview">WebViewとJavaScript</string>
+    <string name="wp_test_step_filters">uBlock Originのフィルターリスト</string>
+    <string name="wp_test_step_session">Spotifyにログイン済み</string>
+    <string name="wp_test_step_drm">Widevine DRM</string>
+    <string name="wp_test_step_hosts">Spotifyのサーバーに到達できる</string>
+    <string name="wp_test_step_playback">再生が始まる</string>
+    <string name="update_check">アップデートを確認</string>
+    <string name="update_checking">アップデートを確認中…</string>
+    <string name="update_up_to_date">最新バージョンです</string>
+    <string name="update_check_failed">確認に失敗しました</string>
+    <string name="update_available_title">アップデートがあります</string>
+    <string name="update_download">ダウンロード</string>
+    <string name="update_install">インストール</string>
+    <string name="update_retry">再試行</string>
+    <string name="update_downloading">ダウンロード中…</string>
+    <string name="update_cancel">キャンセル</string>
+    <string name="update_open_github">GitHubで開く</string>
+    <string name="update_choose_installer">インストーラーを選択</string>
+    <string name="update_other_installer">他のインストーラー…</string>
+    <string name="update_check_on_start">起動時にアップデートを確認</string>
+    <string name="update_check_on_start_desc">アプリ起動のたびにGitHubで新しいバージョンを確認します。</string>
+
+    <!-- v2.8 i18n backfill (previously falling back to English) -->
+    <string name="backend_ytdlp">yt-dlp（YouTube）</string>
+    <string name="settings_stream_cache">保存した曲</string>
+    <string name="settings_stream_cache_enabled">この端末に曲を保存する</string>
+    <string name="settings_stream_cache_desc">一度再生した曲はここに残るので、次からはすぐに再生でき、通信も使わず、オフラインでも聴けます。キャッシュとは別なので、キャッシュを消しても（システムが自動で消しても）ここに残ります。容量が足りなくなると、最後に聴いたのが古い曲から消えます。端末にすでにある曲がコピーされることはありません。オフにすると端末内のプレイヤー用サーバーも起動しなくなります。</string>
+    <string name="settings_stream_cache_using">%1$s を使用中</string>
+    <string name="settings_stream_cache_clear">消去</string>
+    <!-- E104 — 設定カテゴリ -->
+    <string name="radio_after_context">%1$s のラジオ</string>
+    <!-- E102 — メトリクス刷新 -->
+    <!-- 4.0: Spotify アカウントなしで使える -->
+    <string name="lyrics_provider_spotify">Spotify（公式・アカウント必要）</string>
+    <string name="tile_play">再生</string>
+    <string name="tile_pause">一時停止</string>
+    <string name="widget_previous">前へ</string>
+    <string name="widget_next">次へ</string>
+    <string name="widget_description">ホーム画面から再生や曲送りができます</string>
+    <string name="shortcut_resume">続きを聴く</string>
+    <string name="shortcut_search">検索</string>
+    <string name="tile_what_song">この曲は何？</string>
+    <string name="alarm">アラーム</string>
+    <string name="alarm_snooze">10分後に再通知</string>
+    <string name="alarm_stop">停止</string>
+    <string name="shortcut_dj">DJ</string>
+    <string name="settings_dj_local_ready">この端末で Gemini Nano が使えます。DJ は端末の AI ハードウェアで動き、データは外に出ません。</string>
+    <string name="settings_dj_local_downloading">Gemini Nano をダウンロード中… 完了まではヒューリスティック DJ を使います。</string>
+    <string name="settings_dj_local_downloadable">この端末は Gemini Nano に対応しています。一度ダウンロードが必要です。</string>
+    <string name="settings_dj_local_download">ダウンロード</string>
+    <string name="settings_dj_local_unsupported">この端末には端末上の AI（AICore）がありません。ヒューリスティック DJ を使います。</string>
+    <string name="settings_dj_local_size">端末上で %1$s</string>
+    <string name="settings_dj_local_progress">%1$s / %2$s</string>
+    <string name="settings_dj_local_download_size">ダウンロード（%1$s）</string>
+    <string name="settings_dj_local_check_update">更新を確認</string>
+    <string name="settings_dj_local_manage">AICore のストレージ</string>
+    <string name="settings_dj_local_manage_desc">Gemini Nano は Android（AICore）のもので、他のアプリも使います。容量はシステム設定の AICore から解放できます。</string>
+    <string name="settings_max_video_quality">最高画質の動画</string>
+    <string name="settings_max_video_quality_desc">ミュージックビデオを1080p以上で読み込みます。遅い場合はオフにしてください。</string>
+    <string name="settings_offload">オーディオチップで再生（省電力）</string>
+    <string name="settings_offload_desc">画面オフ時は端末のオーディオDSPが音楽をデコードし、プロセッサは数分間スリープします。対応端末のみ。一部の端末で曲が途中で終わったり、シーク位置がずれたりするため、既定ではオフです。</string>
+    <string name="settings_offload_blocked_eq">イコライザーがオンの間は使われません（イコライザーにはプロセッサが必要です）。</string>
+    <string name="settings_offload_blocked_fade">曲間フェードがオンの間は使われません（フェードにはプロセッサが必要です）。</string>
+    <string name="settings_offload_blocked_speed">速度やピッチを変えている間は使われません（変更にはプロセッサが必要です）。</string>
+    <string name="settings_offload_blocked_silence">無音スキップ中は使用されません。無音の検出にプロセッサが必要です。</string>
+    <string name="settings_offload_blocked_autoeq">AutoEq がこの出力を補正している間は使用されません。補正にプロセッサが必要です。</string>
+    <string name="settings_bitperfect">ビットパーフェクト USB 出力</string>
+    <string name="settings_bitperfect_desc">Android のミキサーを通さず、デコードしたままの音声を元のサンプルレートで USB DAC に送ります。Android 14 が必要です。USB DAC の接続中は音量の正規化と ReplayGain を適用せず、オフロードも使いません。24 ビットのファイルは 16 ビットで届きます。</string>
+    <string name="settings_bitperfect_old_android">Android 14 以降が必要です。</string>
+    <string name="settings_bitperfect_no_usb">USB DAC が接続されていません。</string>
+    <string name="settings_bitperfect_next_song">次の曲から有効になります。</string>
+    <string name="settings_bitperfect_active">%1$s へビットパーフェクト: %2$s</string>
+    <string name="settings_bitperfect_no_match">%1$s は %2$s のビットパーフェクトに対応していません。システムのミキサーが変換します。</string>
+    <string name="settings_bitperfect_spoiled">%1$s が有効な間はビットパーフェクトになりません (サンプルが変わります)。</string>
+    <string name="settings_bitperfect_spoiler_eq">イコライザー</string>
+    <string name="settings_bitperfect_spoiler_autoeq">AutoEq</string>
+    <string name="settings_bitperfect_spoiler_fade">曲間のフェード</string>
+    <string name="settings_bitperfect_spoiler_speed">再生速度の変更</string>
+    <string name="settings_bitperfect_spoiler_silence">無音のスキップ</string>
+    <string name="settings_offload_blocked_bitperfect">ビットパーフェクト USB 出力が有効な間は使用されません。デコードした音声が必要です。</string>
+    <string name="jam_title">Jam</string>
+    <string name="jam_desc">一緒に聴く: ルームの全員がホストのキューを自分のスマホで同期して聴きます。ゲストはスキップ、戻る、キューからの選曲ができます。一時停止は自分のスマホだけです。同じ Wi-Fi は不要です。</string>
+    <string name="jam_start">Jam を始める</string>
+    <string name="jam_join">このコードで参加</string>
+    <string name="jam_failed">接続できませんでした: %1$s</string>
+    <string name="jam_kicked">ホストによって Jam から外されました。</string>
+    <string name="jam_hosting">ホスト中です。このコードを共有してください:</string>
+    <string name="jam_joined">Jam に参加中</string>
+    <string name="jam_reconnecting">再接続中…</string>
+    <string name="jam_invite">コード %1$s で Rustify の Jam に参加してください</string>
+    <string name="jam_share">コードを共有</string>
+    <string name="jam_people">ルームの人数: %1$d</string>
+    <string name="jam_host">ホスト</string>
+    <string name="jam_remove">外す</string>
+    <string name="jam_leave">退出</string>
+    <string name="jam_close">閉じる</string>
+    <string name="settings_jam_desc">Jam は MQTT ブローカーを経由します。送信内容はすべてルームコードで暗号化されるため、ブローカーには意味のないデータしか見えません。既定は HiveMQ の公開ブローカーで、自分のもの (NAS の Mosquitto など) も使えます。</string>
+    <string name="settings_jam_name">Jam での名前</string>
+    <string name="settings_jam_broker">ブローカー</string>
+    <string name="settings_jam_port">ポート (8883 = TLS)</string>
+    <string name="settings_jam_save">保存</string>
+    <string name="settings_jam_default">既定</string>
+    <string name="settings_stereo">ステレオツール</string>
+    <string name="settings_offload_blocked_stereo">ステレオツールが有効な間は使用されません。アプリ内で音声を処理します。</string>
+    <string name="settings_offload_blocked_drift">Rustify を再起動するまでオフ：この端末ではチップ再生中に曲の位置がずれました（進捗バーが先走る・先頭に戻る）。曲が途中で終わらないようにオフにしています。</string>
+    <string name="settings_disconnect">ヘッドホンが外れたとき</string>
+    <string name="settings_disconnect_desc">すぐに一時停止するので、スピーカーから音が出ることはありません。この時間内にヘッドホン、車、ケーブルが戻れば、自動で再開します。</string>
+    <string name="settings_disconnect_seconds">%1$d 秒</string>
+    <string name="settings_disconnect_minutes">%1$d 分</string>
+    <string name="settings_disconnect_never">一時停止のまま</string>
+    <string name="settings_ignore_connect_play">接続時の再生を無視</string>
+    <string name="settings_ignore_connect_play_desc">車やヘッドホンには、接続した瞬間に勝手に再生を始めるものがあります。オンにすると、最初の5秒間の再生指示を無視します。その間にハンドルの再生ボタンを押した場合も無視されます。</string>
+    <string name="settings_headset">ヘッドホンのボタン</string>
+    <string name="settings_headset_desc">有線・Bluetoothヘッドホンのボタンの動作。1回押すと必ず再生／一時停止します。</string>
+    <string name="settings_headset_double">2回押し</string>
+    <string name="settings_headset_triple">3回押し</string>
+    <string name="settings_headset_next">次の曲</string>
+    <string name="settings_headset_previous">前の曲</string>
+    <string name="settings_headset_nothing">何もしない</string>
+    <string name="common_cancel">キャンセル</string>
+    <string name="common_total">合計</string>
+    <string name="notif_mode_in_order">順番に再生</string>
+    <string name="notif_mode_shuffle">シャッフル</string>
+    <string name="notif_channel">再生</string>
+    <string name="notif_channel_desc">Rustify の再生コントロール</string>
+    <string name="notif_mode_repeat">リピート</string>
+    <string name="settings_headphones">ヘッドホンと車</string>
+    <string name="settings_video">動画</string>
+    <string name="downloads_channel">ダウンロード</string>
+    <string name="downloads_left">ダウンロード中：残り %1$d 曲</string>
+    <string name="settings_silent_pause">音量ゼロで一時停止</string>
+    <string name="settings_silent_pause_desc">音量を上げると再開します。</string>
+    <string name="settings_home_icon">ホーム画面のアイコン</string>
+    <string name="settings_home_icon_desc">色をタップするとその色のRustifyを追加します。いつものアイコンはアプリ一覧に残ります。</string>
+    <string name="playback_retrying">再試行中（%1$d/2）…</string>
+    <string name="travel_no_maps_app">経路を開けるアプリがありません</string>
+    <string name="settings_offload_blocked_karaoke">カラオケ中は使用されません。ボーカルはアプリ内でミックスされます。</string>
+    <string name="settings_offload_blocked_metronome">メトロノームの使用中は使われません。クリック音はアプリ内で加えられます。</string>
+    <string name="settings_karaoke">カラオケ</string>
+    <string name="settings_watch">スマートウォッチ</string>
+    <string name="settings_watch_hint">Wear OS版Rustifyは、ここで再生中の曲と歌詞を表示し、スマホなしで聴けるよう曲を時計に保存します。</string>
+    <string name="settings_watch_none">このスマホに接続された時計はありません。</string>
+    <string name="settings_watch_ready">Rustifyインストール済み</string>
+    <string name="settings_watch_without">Rustifyなし</string>
+    <string name="settings_watch_how">時計へのインストール方法</string>
+    <string name="update_available_subtitle">新しいバージョンのRustifyをダウンロードしてインストールできます。</string>
+    <string name="update_version_transition">インストール済み: %1$s → 新規: %2$s</string>
+    <string name="update_later">後で</string>
+    <string name="web_player_gave_up">Spotify のページが 2 回続けて開始しなかったため、Rustify 自身のエンジンで再生しています。もう一度試すには、オフにしてからオンにしてください。</string>
+    <string name="wp_test_crashed">Spotify のページでこの端末の WebView（%1$s）がクラッシュしました。Android System WebView を更新すると直ることがほとんどです。</string>
+    <string name="web_player_refused">Spotify はこの端末のブラウザでの再生を許可していないため、Rustify 自身のエンジンで再生します。もう一度確認するには、オフにしてからオンにしてください。</string>
+    <string name="rules">自動で鳴らす</string>
+    <string name="rule_play">音楽を再生</string>
+</resources>

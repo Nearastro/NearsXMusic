@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings: Diagnostics / Logs -->
+    <string name="settings_diagnostics">Diagnostics / Logs</string>
+    <string name="settings_capture_logs">Capture logs</string>
+    <string name="settings_capture_logs_desc">Record this app\'s logcat to diagnose issues without ADB.</string>
+    <string name="settings_view_logs">View logs</string>
+
+</resources>

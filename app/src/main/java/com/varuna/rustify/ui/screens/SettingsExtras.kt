@@ -1,0 +1,203 @@
+@file:Suppress("SpellCheckingInspection")
+@file:SuppressLint("UseKtx")
+
+package com.varuna.rustify.ui.screens
+
+import com.varuna.rustify.ui.theme.AccentColor
+import android.annotation.SuppressLint
+import android.content.Context
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextFieldDefaults
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.core.content.edit
+import com.varuna.rustify.R
+import com.varuna.rustify.bridge.YtMusicRepository
+import com.varuna.rustify.ui.theme.tone
+
+// SettingsExtras.kt -- extraido de SettingsScreen.kt en la 3.5.
+//
+// Android Auto, el inspector de hashes de Spotify y el mapa de viajes.
+//
+// SettingsScreen.kt eran 3 796 lineas, de las que 1 875 estaban dentro de una sola funcion. Este
+// corte se lleva los ayudantes de nivel superior, que son la mitad mecanica: cada uno es una
+// seccion independiente de la pantalla y ninguno comparte estado con los demas. Lo que queda en
+// SettingsScreen.kt es el composable grande, que es otra conversacion.
+//
+// Las funciones movidas pasaron de private a internal: en Kotlin un private de nivel superior
+// es privado *del fichero*, asi que moverlas sin mas las habria hecho invisibles para la pantalla
+// que las llama.
+
+@Composable
+internal fun AndroidAutoPreviewSection(context: Context) {
+    val prefs = remember { context.getSharedPreferences("rustify_settings", Context.MODE_PRIVATE) }
+    var enabled by remember { mutableStateOf(prefs.getBoolean("debug_auto_preview", false)) }
+    val ytmRepo = remember { YtMusicRepository(context.filesDir) }
+    var path by remember { mutableStateOf(listOf("root")) }
+
+    SettingsTitle(stringResource(R.string.settings_debug))
+    SettingsCard {
+        Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f).padding(end = 16.dp)) {
+                Text(stringResource(R.string.settings_auto_preview), color = Color.White, fontSize = 14.sp)
+                Hint(stringResource(R.string.settings_auto_preview_hint))
+            }
+            Switch(checked = enabled, onCheckedChange = { enabled = it; prefs.edit { putBoolean("debug_auto_preview", it) } },
+                colors = com.varuna.rustify.ui.theme.RustifySwitch.colors())
+        }
+        if (enabled) {
+            Spacer(Modifier.height(12.dp))
+            // Async load (as in the car): also resolves Spotify playlists and albums.
+            var nodes by remember { mutableStateOf<List<com.varuna.rustify.player.BrowseTree.Node>>(emptyList()) }
+            var loadingNodes by remember { mutableStateOf(false) }
+            LaunchedEffect(path) {
+                loadingNodes = true
+                nodes = com.varuna.rustify.player.BrowseTree.children(com.varuna.rustify.ui.AndroidAppPlatform(context), com.varuna.rustify.player.AudioPlayerService.getInstance(context), path.last(), ytmRepo)
+                loadingNodes = false
+            }
+            if (path.size > 1) {
+                Text("← " + stringResource(R.string.settings_back), color = AccentColor, fontSize = 13.sp,
+                    modifier = Modifier.clickable { path = path.dropLast(1) }.padding(vertical = 6.dp))
+            }
+            if (loadingNodes && nodes.isEmpty()) {
+                CircularProgressIndicator(color = AccentColor, strokeWidth = 2.dp, modifier = Modifier.size(20.dp).padding(vertical = 4.dp))
+            } else if (nodes.isEmpty()) {
+                Hint(stringResource(R.string.settings_auto_preview_empty), Modifier.padding(vertical = 8.dp))
+            } else nodes.take(60).forEach { node ->
+                val art = node.imageUrl ?: node.track?.album?.images?.firstOrNull()?.url
+                Row(
+                    modifier = Modifier.fillMaxWidth()
+                        .let { m -> if (node.browsable) m.clickable { path = path + node.id } else m }
+                        .padding(vertical = 6.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    // Cover art (as it would appear in the car); falls back to a ▸/♪ icon.
+                    Box(
+                        modifier = Modifier.size(40.dp).clip(RoundedCornerShape(6.dp)).background(tone(0x2A)),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        if (!art.isNullOrBlank()) {
+                            coil3.compose.AsyncImage(
+                                model = art, contentDescription = null,
+                                modifier = Modifier.fillMaxSize(), contentScale = ContentScale.Crop
+                            )
+                        } else {
+                            Text(if (node.browsable) "▸" else "♪", color = Color.Gray, fontSize = 16.sp)
+                        }
+                    }
+                    Spacer(Modifier.width(12.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text(node.title, color = Color.White, fontSize = 14.sp, maxLines = 1)
+                        if (node.subtitle.isNotBlank()) Text(node.subtitle, color = Color.Gray, fontSize = 12.sp, maxLines = 1)
+                    }
+                    if (node.browsable) Text("›", color = Color.Gray, fontSize = 18.sp)
+                }
+            }
+        }
+    }
+}
+
+@Composable
+internal fun TravelMapSection(context: Context) {
+    val prefs = remember { com.varuna.rustify.platform.KeystoreSecrets.prefs(context, "rustify_settings") }
+    var mapTilerKey by remember {
+        mutableStateOf(
+            prefs.getString(com.varuna.rustify.travel.TravelSettings.KEY_MAPTILER_KEY) ?: ""
+        )
+    }
+    val green = AccentColor
+
+    SettingsTitle(stringResource(R.string.travel_title))
+    SettingsCard {
+        Text(
+            stringResource(R.string.travel_maptiler_key),
+            color = Color.White, fontSize = 14.sp, fontWeight = FontWeight.SemiBold
+        )
+        Spacer(Modifier.height(4.dp))
+        Hint(stringResource(R.string.travel_maptiler_key_desc))
+        Spacer(Modifier.height(8.dp))
+        OutlinedTextField(
+            value = mapTilerKey,
+            onValueChange = {
+                mapTilerKey = it.trim()
+                prefs.putString(com.varuna.rustify.travel.TravelSettings.KEY_MAPTILER_KEY, mapTilerKey)
+            },
+            singleLine = true,
+            placeholder = { Text("abcDEF123456", color = Color(0xFF555555), fontSize = 13.sp) },
+            modifier = Modifier.fillMaxWidth(),
+            colors = TextFieldDefaults.colors(
+                focusedTextColor = Color.White, unfocusedTextColor = Color.White,
+                focusedContainerColor = tone(0x2C), unfocusedContainerColor = tone(0x2C),
+                focusedIndicatorColor = green, focusedLabelColor = green, cursorColor = green
+            )
+        )
+        Spacer(Modifier.height(8.dp))
+        Hint(stringResource(if (mapTilerKey.isBlank()) R.string.travel_maptiler_key_off else R.string.travel_maptiler_key_on))
+    }
+
+    SettingsCard {
+        Text(
+            stringResource(R.string.travel_google_key),
+            color = Color.White, fontSize = 14.sp, fontWeight = FontWeight.SemiBold
+        )
+        Spacer(Modifier.height(4.dp))
+        Hint(stringResource(R.string.travel_google_key_desc))
+        Spacer(Modifier.height(8.dp))
+        var googleKey by remember {
+            mutableStateOf(
+                prefs.getString(com.varuna.rustify.travel.TravelSettings.KEY_GEOCODING_API_KEY) ?: ""
+            )
+        }
+        OutlinedTextField(
+            value = googleKey,
+            onValueChange = {
+                googleKey = it.trim()
+                prefs.putString(com.varuna.rustify.travel.TravelSettings.KEY_GEOCODING_API_KEY, googleKey)
+            },
+            singleLine = true,
+            placeholder = { Text("AIzaSy...", color = Color(0xFF555555), fontSize = 13.sp) },
+            modifier = Modifier.fillMaxWidth(),
+            colors = TextFieldDefaults.colors(
+                focusedTextColor = Color.White, unfocusedTextColor = Color.White,
+                focusedContainerColor = tone(0x2C), unfocusedContainerColor = tone(0x2C),
+                focusedIndicatorColor = green, focusedLabelColor = green, cursorColor = green
+            )
+        )
+        Spacer(Modifier.height(8.dp))
+        Hint(if (googleKey.isBlank())
+                stringResource(R.string.travel_google_key_off)
+            else
+                stringResource(R.string.travel_google_key_on))
+    }
+}
+

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 設定: 診断 / ログ -->
+    <string name="settings_diagnostics">診断 / ログ</string>
+    <string name="settings_capture_logs">ログを記録</string>
+    <string name="settings_capture_logs_desc">ADBなしで問題を診断するためにアプリのlogcatを記録します。</string>
+    <string name="settings_view_logs">ログを表示</string>
+
+</resources>

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NearsXMusic</string>
+
+    <!-- Settings -->
+    <string name="settings_extraction_engine">Extraction Engine</string>
+    <string name="settings_ytdlp_desc">The internal engine responsible for obtaining direct links without cuts or blocks. Update it if any song starts giving an error.</string>
+    <string name="settings_canvas_fit_title">Fit Canvas to width</string>
+    <string name="settings_canvas_fit_desc">Keep the Canvas video\'s aspect ratio (fit to width). Turn off to stretch it full-screen.</string>
+    <string name="settings_ytdlp_current_version">Current version: %1$s</string>
+    <string name="settings_ytdlp_updated">yt-dlp updated</string>
+    <string name="settings_nightly_version">Nightly Version</string>
+    <string name="settings_nightly_desc">Daily build with the latest anti-block fixes. May be unstable.</string>
+
+    <!-- E60 — Audio backends -->
+    <string name="backend_ytdlp">yt-dlp (YouTube)</string>
+    <string name="settings_stream_cache">Stored songs</string>
+    <string name="settings_stream_cache_enabled">Keep songs on this device</string>
+    <string name="settings_stream_cache_desc">A song you have played once is kept here, so playing it again starts straight away, uses no data and works with no connection at all. They are not part of the cache: emptying it, or the system doing so, leaves them here. When there is no room, those played longest ago go first. Songs already on your phone are never copied. Turning it off also keeps the local player server from starting at all.</string>
+    <string name="settings_stream_cache_using">Using %1$s</string>
+    <string name="settings_stream_cache_clear">Clear</string>
+    <!-- E104 — Settings categories -->
+
+    <string name="settings_storage">Storage</string>
+    <string name="storage_apart">Songs taken apart (karaoke, practice)</string>
+    <string name="storage_streamed">Audio cache</string>
+    <string name="storage_of_cache">Of all this, %1$s is cache: the system may empty it by itself, and what you keep stays.</string>
+    <string name="storage_images">Covers and pictures</string>
+    <string name="storage_languages">Languages for translating lyrics</string>
+    <string name="storage_lists">Your lists, to open at once</string>
+    <string name="storage_other">Everything else</string>
+    <string name="settings_download_mp3">Convert to MP3</string>
+    <string name="settings_download_mp3_desc">Off: downloads keep the audio as served (Opus or M4A), smaller and with no quality lost. On: 320 kbps MP3 for players that read nothing else.</string>
+    <string name="playback_waiting_network">No connection — it will continue here when the network is back</string>
+    <string name="playback_no_source">No source could play it</string>
+    <string name="playback_failing_in_a_row">Several songs in a row would not play, so playback stopped here instead of skipping through the queue. Press play to try again.</string>
+
+    <!-- Track Options Menu -->
+    <string name="radio_after_context">%1$s radio</string>
+
+    <!-- LibraryScreen extras -->
+
+    <string name="track_menu_url_not_found">Could not find audio</string>
+    <string name="track_menu_download_error">Download error</string>
+    <string name="track_menu_downloaded_toast">Track downloaded: %1$s</string>
+
+    <!-- Library -->
+
+    <!-- General -->
+    <string name="general_retry">Retry</string>
+
+    <!-- E40 — YouTube Music -->
+
+    <!-- E90 — DJ IA -->
+    <string name="settings_dj_local_note">Checking whether this phone has on-device AI…</string>
+    <!-- Lyrics providers (chain) + Debug (Android Auto preview) -->
+    <string name="lyrics_provider_lrclib">LRCLIB</string>
+    <string name="lyrics_provider_file">The file\'s own</string>
+    <string name="lyrics_provider_musixmatch">Musixmatch</string>
+    <string name="lyrics_provider_genius">Genius</string>
+    <string name="lyrics_provider_petitlyrics">PetitLyrics</string>
+    <string name="settings_debug">Debug</string>
+    <string name="settings_auto_preview">Android Auto preview</string>
+    <string name="settings_auto_preview_hint">Approximation of the browse tree Android Auto would show.</string>
+    <string name="settings_auto_preview_empty">Nothing here yet.</string>
+    <string name="settings_back">Back</string>
+    <!-- E99 — travel playlist -->
+    <string name="travel_title">Travel playlist</string>
+    <string name="travel_maptiler_key">MapTiler API key (optional)</string>
+    <string name="travel_maptiler_key_desc">Leave blank to use the bundled keyless OSM basemap. To get sharper vector tiles, create a free account at maptiler.com and paste your key here.</string>
+    <string name="travel_google_key">Google Geocoding API key (optional)</string>
+    <string name="travel_google_key_desc">Create a Google Cloud project and enable the Geocoding API. When set, it is used instead of the keyless search and finds rural addresses better. Google gives a monthly free allowance.</string>
+    <string name="travel_google_key_on">Search uses Google Geocoding (excellent for any address).</string>
+    <string name="travel_google_key_off">Search uses Photon+Nominatim (OpenStreetMap, keyless).</string>
+    <string name="travel_maptiler_key_off">Using the keyless basemap (OpenFreeMap / OpenStreetMap).</string>
+    <string name="travel_maptiler_key_on">Using MapTiler Cloud vector tiles with your key.</string>
+
+    <!-- E109 — In-app updater -->
+    <string name="web_player_title">Web Player</string>
+    <string name="web_player_reload">Reload</string>
+    <string name="web_player_layout_width">Layout width</string>
+    <string name="web_player_layout_mobile">Mobile</string>
+    <string name="web_player_two_finger_hint">Tap a song with two fingers to play it — Spotify\'s player needs a double-click, which a touchscreen can\'t send.</string>
+    <!-- E124 — virtual mouse -->
+    <string name="web_player_pointer">Pointer</string>
+    <string name="web_player_pointer_hint">Drag to move the pointer · tap to click · two-finger tap to play · two fingers to scroll.</string>
+    <string name="web_player_adblock">Block trackers</string>
+    <string name="web_player_adblock_desc">Filters third-party ads and trackers in the web player with uBlock Origin\'s lists. Spotify\'s own servers are never filtered. Turn it off if a page misbehaves.</string>
+    <!-- E120 — Doze exemption -->
+    <string name="settings_battery_title">Background playback</string>
+    <string name="settings_battery_exempt">Battery optimisation is off for Rustify</string>
+    <string name="settings_battery_restricted">Battery optimisation is restricting Rustify</string>
+    <string name="settings_battery_desc">With the screen off for a while Android suspends network access and ignores wake locks, so the next track can\'t be loaded and playback stops until you wake the phone. Allowing background use is the only way around it. Reinstalling the app resets this.</string>
+    <string name="settings_battery_allow">Allow background use</string>
+    <string name="settings_battery_vendor_hint">Your manufacturer adds its own battery management on top of Android\'s, and only Android\'s can be read here — so this may stay red even once you\'ve set things correctly. Also set the app\'s battery setting to “No restrictions” and enable Autostart, then check whether playback still stops.</string>
+    <!-- E117 — Web player as a playback engine, with fallback and a self-test -->
+    <string name="settings_playback_engine">Playback engine</string>
+    <string name="web_player_backend">Prefer Spotify\'s web player (experimental)</string>
+    <string name="web_player_backend_desc">Tracks are played by Spotify\'s own web player while Rustify\'s controls drive it. Anything it can\'t play — local files, YouTube Music, or a track the page refuses to start — falls back to the backends above.</string>
+    <string name="wp_test_run">Test the web player</string>
+    <string name="wp_test_hint">Checks every requirement in order and really starts a track. It uses whatever is playing, or your Liked Songs.</string>
+    <string name="notif_save">Save to your library</string>
+    <string name="notif_saved">Remove from your library</string>
+    <string name="wp_test_step_webview">WebView and JavaScript</string>
+    <string name="wp_test_step_filters">uBlock Origin filter lists</string>
+    <string name="wp_test_step_session">Signed in to Spotify</string>
+    <string name="wp_test_step_drm">Widevine DRM</string>
+    <string name="wp_test_step_hosts">Spotify\'s own hosts reachable</string>
+    <string name="wp_test_step_playback">Playback starts</string>
+    <string name="update_check">Check for updates</string>
+    <string name="update_checking">Checking for updates…</string>
+    <string name="update_up_to_date">You\'re on the latest version</string>
+    <string name="update_check_failed">Update check failed</string>
+    <string name="update_available_title">Update available</string>
+    <string name="update_download">Download</string>
+    <string name="update_install">Install</string>
+    <string name="update_retry">Retry</string>
+    <string name="update_downloading">Downloading…</string>
+    <string name="update_cancel">Cancel</string>
+    <string name="update_open_github">Open on GitHub</string>
+    <string name="update_choose_installer">Choose an installer</string>
+    <string name="update_other_installer">Other installer…</string>
+    <string name="update_check_on_start">Check for updates on launch</string>
+    <string name="update_check_on_start_desc">Look for a new version on GitHub each time the app starts.</string>
+    <!-- 4.0: the app works without a Spotify account -->
+    <string name="lyrics_provider_spotify">Spotify (official, needs an account)</string>
+    <string name="tile_play">Play</string>
+    <string name="tile_pause">Pause</string>
+    <string name="widget_previous">Previous</string>
+    <string name="widget_next">Next</string>
+    <string name="widget_description">Play and skip songs from the home screen</string>
+    <string name="shortcut_resume">Keep listening</string>
+    <string name="shortcut_search">Search</string>
+    <string name="tile_what_song">What song is this?</string>
+    <string name="alarm">Alarm</string>
+    <string name="alarm_snooze">Snooze 10 min</string>
+    <string name="alarm_stop">Stop</string>
+    <string name="shortcut_dj">DJ</string>
+    <string name="settings_dj_local_ready">Gemini Nano is ready on this phone. The DJ runs on its AI hardware: offline, nothing leaves the device.</string>
+    <string name="settings_dj_local_downloading">Downloading Gemini Nano… Until it finishes, the DJ uses the heuristic.</string>
+    <string name="settings_dj_local_downloadable">This phone can run Gemini Nano; it has to be downloaded once.</string>
+    <string name="settings_dj_local_download">Download</string>
+    <string name="settings_dj_local_unsupported">This phone has no on-device AI (AICore). The DJ uses the heuristic instead.</string>
+    <string name="settings_dj_local_size">%1$s on the phone</string>
+    <string name="settings_dj_local_progress">%1$s of %2$s</string>
+    <string name="settings_dj_local_download_size">Download (%1$s)</string>
+    <string name="settings_dj_local_check_update">Check for update</string>
+    <string name="settings_dj_local_manage">Storage in AICore</string>
+    <string name="settings_dj_local_manage_desc">Gemini Nano belongs to Android (AICore) and other apps use it too; its space is freed from AICore in the system settings.</string>
+    <string name="settings_max_video_quality">Highest video quality</string>
+    <string name="settings_max_video_quality_desc">Try 1080p or higher for music videos. Turn off if they load slowly.</string>
+    <string name="settings_offload">Play through the audio chip (saves battery)</string>
+    <string name="settings_offload_desc">With the screen off, the phone\'s audio DSP decodes the music and the processor sleeps for minutes at a time. Only on phones that support it. Off by default: on some phones it cuts songs short or seeks to the wrong place.</string>
+    <string name="settings_offload_blocked_eq">Not in use while the equalizer is on: the equalizer needs the processor.</string>
+    <string name="settings_offload_blocked_fade">Not in use while fading between songs: the fade needs the processor.</string>
+    <string name="settings_offload_blocked_speed">Not in use while the speed or pitch is changed: changing them needs the processor.</string>
+    <string name="settings_offload_blocked_silence">Not in use while skipping silence: finding the silence needs the processor.</string>
+    <string name="settings_offload_blocked_autoeq">Not in use while AutoEq corrects this output: the correction needs the processor.</string>
+    <string name="settings_bitperfect">Bit-perfect USB output</string>
+    <string name="settings_bitperfect_desc">Sends each song to a USB DAC exactly as decoded, at its own sample rate, without Android\'s mixer. Needs Android 14. While a USB DAC is connected, volume normalisation and ReplayGain are skipped and offload is not used. 24-bit files still arrive as 16-bit.</string>
+    <string name="settings_bitperfect_old_android">Needs Android 14 or later.</string>
+    <string name="settings_bitperfect_no_usb">No USB DAC connected.</string>
+    <string name="settings_bitperfect_next_song">Takes effect with the next song.</string>
+    <string name="settings_bitperfect_active">Bit-perfect to %1$s: %2$s</string>
+    <string name="settings_bitperfect_no_match">%1$s does not offer %2$s bit-perfect: the system mixer converts it.</string>
+    <string name="settings_bitperfect_spoiled">Not bit-perfect while %1$s is on: it changes the samples.</string>
+    <string name="settings_bitperfect_spoiler_eq">the equaliser</string>
+    <string name="settings_bitperfect_spoiler_autoeq">AutoEq</string>
+    <string name="settings_bitperfect_spoiler_fade">the fade between songs</string>
+    <string name="settings_bitperfect_spoiler_speed">a changed speed</string>
+    <string name="settings_bitperfect_spoiler_silence">skipping silence</string>
+    <string name="settings_offload_blocked_bitperfect">Not in use while bit-perfect USB output is on: it needs the decoded audio.</string>
+    <string name="jam_title">Jam</string>
+    <string name="jam_desc">Listen together: everyone in the room hears the host\'s queue on their own phone, in step. Guests can skip, go back and pick songs in the queue; pausing only pauses your phone. Nobody needs to be on the same Wi-Fi.</string>
+    <string name="jam_start">Start a Jam</string>
+    <string name="jam_join">Join with this code</string>
+    <string name="jam_failed">Could not connect: %1$s</string>
+    <string name="jam_kicked">The host removed you from the Jam.</string>
+    <string name="jam_hosting">You are hosting. Share this code:</string>
+    <string name="jam_joined">You are in the Jam</string>
+    <string name="jam_reconnecting">Reconnecting…</string>
+    <string name="jam_invite">Join my Rustify Jam with the code %1$s</string>
+    <string name="jam_share">Share the code</string>
+    <string name="jam_people">In the room: %1$d</string>
+    <string name="jam_host">host</string>
+    <string name="jam_remove">Remove</string>
+    <string name="jam_leave">Leave</string>
+    <string name="jam_close">Close</string>
+    <string name="settings_jam_desc">Jams go through an MQTT broker; everything sent is encrypted with the room code, so the broker only sees noise. The public HiveMQ broker is the default; you can use your own (a Mosquitto on the NAS).</string>
+    <string name="settings_jam_name">Your name in a Jam</string>
+    <string name="settings_jam_broker">Broker</string>
+    <string name="settings_jam_port">Port (8883 = TLS)</string>
+    <string name="settings_jam_save">Save</string>
+    <string name="settings_jam_default">Default</string>
+    <string name="settings_stereo">Stereo tools</string>
+    <string name="settings_offload_blocked_stereo">Not in use while a stereo tool is on: it processes the audio in the app.</string>
+    <string name="settings_offload_blocked_drift">Off until Rustify restarts: on this phone the player lost track of where the song was while the chip played it (the progress bar ran ahead or looped). Turned off to keep songs from ending early.</string>
+    <string name="settings_disconnect">When the headphones disconnect</string>
+    <string name="settings_disconnect_desc">The music pauses at once, so it never plays through the speaker. If the headphones, the car or the cable come back within this time, it carries on by itself.</string>
+    <string name="settings_disconnect_seconds">%1$d s</string>
+    <string name="settings_disconnect_minutes">%1$d min</string>
+    <string name="settings_disconnect_never">Stay paused</string>
+    <string name="settings_ignore_connect_play">Ignore play on connecting</string>
+    <string name="settings_ignore_connect_play_desc">Some cars and headphones start the music by themselves when they connect. With this on, a play in the first 5 seconds is ignored. The play button on a steering wheel pressed in those seconds is ignored too.</string>
+    <string name="settings_headset">Headphone button</string>
+    <string name="settings_headset_desc">For the button on wired and Bluetooth headphones. One press always plays or pauses.</string>
+    <string name="settings_headset_double">Two presses</string>
+    <string name="settings_headset_triple">Three presses</string>
+    <string name="settings_headset_next">Next song</string>
+    <string name="settings_headset_previous">Previous song</string>
+    <string name="settings_headset_nothing">Nothing</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_total">Total</string>
+    <string name="notif_mode_in_order">In order</string>
+    <string name="notif_mode_shuffle">Shuffle</string>
+    <string name="notif_channel">Playback</string>
+    <string name="notif_channel_desc">Rustify\'s playback controls</string>
+    <string name="notif_mode_repeat">Repeat</string>
+    <string name="settings_headphones">Headphones and car</string>
+    <string name="settings_video">Video</string>
+    <string name="downloads_channel">Downloads</string>
+    <string name="downloads_left">Downloading: %1$d left</string>
+    <string name="settings_silent_pause">Pause when the volume is at zero</string>
+    <string name="settings_silent_pause_desc">It carries on when you turn it up again.</string>
+    <string name="settings_home_icon">Icon on the home screen</string>
+    <string name="settings_home_icon_desc">Tap a colour to add Rustify in it. The usual icon stays in the app list.</string>
+    <string name="playback_retrying">Trying again (%1$d/2)…</string>
+    <string name="travel_no_maps_app">No app could open the directions</string>
+    <string name="settings_offload_blocked_karaoke">Not used while singing along: the voice is mixed back in the app.</string>
+    <string name="settings_offload_blocked_metronome">Not used with the metronome on: its clicks are added in the app.</string>
+    <string name="settings_karaoke">Singing along</string>
+    <string name="settings_watch">Watch</string>
+    <string name="settings_watch_hint">Rustify for Wear OS shows what plays here with its lyrics, and keeps songs on the watch to go out without the phone.</string>
+    <string name="settings_watch_none">No watch is connected to this phone.</string>
+    <string name="settings_watch_ready">Rustify is on it</string>
+    <string name="settings_watch_without">Without Rustify</string>
+    <string name="settings_watch_how">How to install it on a watch</string>
+    <string name="update_available_subtitle">A new version of Rustify is ready to download and install.</string>
+    <string name="update_version_transition">Installed: %1$s → New: %2$s</string>
+    <string name="update_later">Later</string>
+    <string name="web_player_gave_up">Spotify\'s page did not start twice in a row, so Rustify is playing with its own engine. Turn this off and on to try the page again.</string>
+    <string name="wp_test_crashed">Spotify\'s page crashed this device\'s WebView (%1$s). Updating Android System WebView usually fixes it.</string>
+    <string name="web_player_refused">Spotify does not let this device\'s browser play its songs, so Rustify plays them with its own engine. To ask again, turn this off and on.</string>
+    <string name="rules">By itself</string>
+    <string name="rule_play">Play the music</string>
+</resources>
